@@ -1,0 +1,1 @@
+if('serviceWorker' in navigator) {window.addEventListener('load', () => {navigator.serviceWorker.register('/boom-no-pote-app/sw.js', { scope: '/boom-no-pote-app/' })})}
